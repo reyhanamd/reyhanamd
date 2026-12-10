@@ -1,51 +1,52 @@
-# Rehan Ahmad
+# ✦ Rehan Ahmad
 
-[@reyhanamd](https://github.com/reyhanamd) · New Delhi
+![Original Repos](https://img.shields.io/badge/Original_Repos-69-6366F1?style=for-the-badge&logo=github&logoColor=white) ![Stars](https://img.shields.io/badge/Public_Stars-78-F59E0B?style=for-the-badge&logo=starship&logoColor=white) ![Followers](https://img.shields.io/badge/Followers-80-EC4899?style=for-the-badge&logo=sparkpost&logoColor=white) ![Primary Language](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-gave it everything I had
+> gave it everything I had
 "And man will have nothing except what he strives for"
 53:39
 doing my part. the rest is His Based in New Delhi.
 
-## About
+## ✦ About Me
 
-Public GitHub records for @reyhanamd span 71 accessible repositories (69 original, 2 forked). Inspected project manifests verify hands-on work with React, Tailwind CSS, Google GenAI SDK, Next.js, Express.js.
+Public GitHub records for @reyhanamd span 71 accessible repositories (69 original, 2 forked). Inspected project manifests verify hands-on work with Next.js, React, Tailwind CSS, Google GenAI SDK, OpenAI SDK.
 
-## Focus & Technical Interests
+## ⚡ Current Focus & Craft
 
-- 31 public original repositories suggest activity in TypeScript Project.
+- 32 public original repositories suggest activity in TypeScript Project.
 - 11 public original repositories suggest activity in AI / Machine Learning.
 - 8 public original repositories suggest activity in Mobile Application.
-- 3 public original repositories suggest activity in Web Application.
+- 2 public original repositories suggest activity in Web Application.
 - 2 public original repositories suggest activity in HTML Project.
 
-## Technical Stack
+## 🛠️ Languages & Tech Stickers
 
-**Primary Languages:** `TypeScript` `HTML` `JavaScript`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Less](https://img.shields.io/badge/Less-334155?style=for-the-badge) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-334155?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-334155?style=for-the-badge) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-**Secondary Languages:** `CSS` `Python` `Less`
+**Primary Languages:** `TypeScript` `HTML` `CSS`
 
-**Frameworks & Libraries:** `React` `Tailwind CSS` `Google GenAI SDK` `Next.js` `Express.js` `OpenAI SDK`
+**Secondary Languages:** `JavaScript` `Less`
 
-**Tools & Platforms:** `TypeScript` `Vite` `Firebase`
+**Frameworks & Libraries:** `Next.js` `React` `Tailwind CSS` `Google GenAI SDK` `OpenAI SDK`
+
+**Tools & Platforms:** `TypeScript` `Firebase`
 
 _Listed directly from GitHub language byte metrics and inspected repository manifests._
 
-## Featured Projects
+## 🚀 Featured Builds
 
-| Repository | Category | Stack | Stars | Status |
-| --- | --- | --- | ---: | --- |
-| [tafseel-al-Quran](https://github.com/reyhanamd/tafseel-al-Quran) | Web Application | React, Express.js, Tailwind CSS | 1 | Apache-2.0 |
-| [CodePulse](https://github.com/reyhanamd/CodePulse) | Web Application | Next.js, React, Tailwind CSS | 1 | Active |
-| [R-reverse](https://github.com/reyhanamd/R-reverse) | AI / Machine Learning | Next.js, React, Tailwind CSS | 4 | Active |
-| [book-design-studio](https://github.com/reyhanamd/book-design-studio) | Web Application | Next.js, React, Tailwind CSS | 4 | Active |
+- **[CodePulse](https://github.com/reyhanamd/CodePulse)** *(TypeScript · 1 stars)* — Leetcode all question , public questions, premium questions and all companies asked questions free page... Free page for all....  
+  Stack: `Next.js` · `React` · `Tailwind CSS` · `TypeScript`
+- **[R-reverse](https://github.com/reyhanamd/R-reverse)** *(TypeScript · 4 stars)* — Osint tool , Images recognition that can help to analyse images and give each and every single details.. and also meta data.   
+  Stack: `Next.js` · `React` · `Tailwind CSS` · `TypeScript`
+- **[book-design-studio](https://github.com/reyhanamd/book-design-studio)** *(TypeScript · 4 stars)* — A production-grade, browser-native book design platform for authors, publishers, and designers.  
+  Stack: `Next.js` · `React` · `Tailwind CSS` · `TypeScript`
+- **[97](https://github.com/reyhanamd/97)** *(HTML · 18 stars)* — A lovely confession for your crush   
+  Stack: `HTML`
 
-- **[tafseel-al-Quran](https://github.com/reyhanamd/tafseel-al-Quran)** — Serene, ad-free Qur'an, Tafsir, Hadith, Recitations, Library & In-Page PDF web app powered by authentic multilingual Islamic APIs. Built by Rehan Ahmad · Designed by Tahreem 🌻
-- **[CodePulse](https://github.com/reyhanamd/CodePulse)** — Leetcode all question , public questions, premium questions and all companies asked questions free page... Free page for all....
-- **[R-reverse](https://github.com/reyhanamd/R-reverse)** — Osint tool , Images recognition that can help to analyse images and give each and every single details.. and also meta data. 
-- **[book-design-studio](https://github.com/reyhanamd/book-design-studio)** — A production-grade, browser-native book design platform for authors, publishers, and designers.
+## 📊 Verified GitHub Snapshot
 
-## GitHub Activity & Language Distribution
+![Original Repos](https://img.shields.io/badge/Original_Repos-69-6366F1?style=for-the-badge&logo=github&logoColor=white) ![Stars](https://img.shields.io/badge/Public_Stars-78-F59E0B?style=for-the-badge&logo=starship&logoColor=white) ![Followers](https://img.shields.io/badge/Followers-80-EC4899?style=for-the-badge&logo=sparkpost&logoColor=white) ![Primary Language](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 | Metric | Verified Public Value |
 | --- | ---: |
@@ -56,20 +57,18 @@ _Listed directly from GitHub language byte metrics and inspected repository mani
 
 **Language Byte Breakdown**
 
-- **TypeScript**: 91.5% (11 repos)
-- **HTML**: 5.2% (5 repos)
-- **JavaScript**: 1.6% (10 repos)
-- **CSS**: 1.3% (11 repos)
-- **Python**: 0.3% (1 repo)
-- **Less**: 0.1% (1 repo)
+- **TypeScript**: 87.6% (7 repos)
+- **HTML**: 9.3% (4 repos)
+- **CSS**: 2.2% (7 repos)
+- **JavaScript**: 0.7% (7 repos)
+- **Less**: 0.3% (1 repo)
 
-> Computed from GitHub /languages byte counts across 12 inspected public repositories.
+> Computed from GitHub /languages byte counts across 8 inspected public repositories.
 
-## Connect
+## 🤝 Connect
 
-[GitHub](https://github.com/reyhanamd) · [Website](https://rehan-portfolio03.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/reyhanamd) [![Website](https://img.shields.io/badge/Website-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rehan-portfolio03.vercel.app/)
 
 ---
 
 _Profile compiled from verified public GitHub repository data on 2026-12-10._
-
