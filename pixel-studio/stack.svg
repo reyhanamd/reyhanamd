@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="158" viewBox="0 0 840 158" role="img" aria-label="Tech stack and languages for reyhanamd">
+  <defs>
+    <clipPath id="langBarClip"><rect x="28" y="46" width="784" height="8" rx="4"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="157" rx="12" fill="#11161f" stroke="#252c38"/>
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#3fb950">&gt; TECH STACK</text>
+  <text x="812" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">5 LANGUAGES · 5 VERIFIED</text>
+  <rect x="28" y="46" width="784" height="8" rx="4" fill="#1a212c"/>
+  <g clip-path="url(#langBarClip)"><rect x="28" y="46" width="685" height="8" fill="#3178C6"/><rect x="713" y="46" width="73" height="8" fill="#E34F26"/><rect x="786" y="46" width="17" height="8" fill="#1572B6"/><rect x="803" y="46" width="6" height="8" fill="#F7DF1E"/><rect x="809" y="46" width="4" height="8" fill="#334155"/></g>
+  
+        <rect x="28" y="66" width="8" height="8" rx="2" fill="#3178C6"/>
+        <text x="41" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9da7b3">TypeScript 87.6%</text>
+        <rect x="158" y="66" width="8" height="8" rx="2" fill="#E34F26"/>
+        <text x="171" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9da7b3">HTML 9.3%</text>
+        <rect x="288" y="66" width="8" height="8" rx="2" fill="#1572B6"/>
+        <text x="301" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9da7b3">CSS 2.2%</text>
+        <rect x="418" y="66" width="8" height="8" rx="2" fill="#F7DF1E"/>
+        <text x="431" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9da7b3">JavaScript 0.7%</text>
+        <rect x="548" y="66" width="8" height="8" rx="2" fill="#334155"/>
+        <text x="561" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#9da7b3">Less 0.3%</text>
+  
+      <rect x="28" y="92" width="100" height="24" rx="5" fill="#0b0f17" stroke="#252c38"/>
+      <rect x="37" y="100" width="8" height="8" rx="2" fill="#3178C6"/>
+      <text x="50" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">TypeScript</text>
+      <rect x="136" y="92" width="62" height="24" rx="5" fill="#0b0f17" stroke="#252c38"/>
+      <rect x="145" y="100" width="8" height="8" rx="2" fill="#E34F26"/>
+      <text x="158" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">HTML</text>
+      <rect x="206" y="92" width="62" height="24" rx="5" fill="#0b0f17" stroke="#252c38"/>
+      <rect x="215" y="100" width="8" height="8" rx="2" fill="#1572B6"/>
+      <text x="228" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">CSS</text>
+      <rect x="276" y="92" width="100" height="24" rx="5" fill="#0b0f17" stroke="#252c38"/>
+      <rect x="285" y="100" width="8" height="8" rx="2" fill="#F7DF1E"/>
+      <text x="298" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">JavaScript</text>
+      <rect x="384" y="92" width="62" height="24" rx="5" fill="#0b0f17" stroke="#252c38"/>
+      <rect x="393" y="100" width="8" height="8" rx="2" fill="#334155"/>
+      <text x="406" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">Less</text>
+  <text x="28" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7d8590">FOCUS: <tspan fill="#9da7b3">TypeScript Project · AI / Machine Learning · Mobile Application</tspan></text>
+</svg>
