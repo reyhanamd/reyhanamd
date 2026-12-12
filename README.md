@@ -8,20 +8,28 @@ The window shows the weather in New Delhi right now. The monitor scrolls my late
 
 ![GitHub statistics for reyhanamd](./pixel-studio/stats.svg)
 
+![Tech stack and languages for reyhanamd](./pixel-studio/stack.svg)
+
 ## > PROJECTS
 
 
 
 <p>
-  <a href="https://github.com/reyhanamd/R-reverse"><img src="./pixel-studio/project-1.svg" width="48.5%" alt="R-reverse" /></a>
-  <a href="https://github.com/reyhanamd/InkScript"><img src="./pixel-studio/project-2.svg" width="48.5%" alt="InkScript" /></a>
+  <a href="https://github.com/reyhanamd/97"><img src="./pixel-studio/project-1.svg" width="48.5%" alt="97" /></a>
+  <a href="https://github.com/reyhanamd/tafseel-al-Quran"><img src="./pixel-studio/project-2.svg" width="48.5%" alt="tafseel-al-Quran" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/reyhanamd/tafseel-al-Quran"><img src="./pixel-studio/project-3.svg" width="48.5%" alt="tafseel-al-Quran" /></a>
-  <a href="https://github.com/reyhanamd/CodePulse"><img src="./pixel-studio/project-4.svg" width="48.5%" alt="CodePulse" /></a>
+  <a href="https://github.com/reyhanamd/PeachWish"><img src="./pixel-studio/project-3.svg" width="48.5%" alt="PeachWish" /></a>
+  <a href="https://github.com/reyhanamd/Sleepslap"><img src="./pixel-studio/project-4.svg" width="48.5%" alt="Sleepslap" /></a>
 </p>
 
 ![GitHub activity for reyhanamd](./pixel-studio/activity.svg)
+
+## > FOCUS
+
+- Public repositories suggest a strong focus on TypeScript-based projects.
+- Activity patterns indicate interest in AI/Machine Learning and Mobile Application development.
+- There is observable work in creating interactive web experiences, such as digital proposal pages.
 
 Pixel Studio · generated with GitFolio README Studio
