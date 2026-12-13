@@ -2,7 +2,7 @@ name: Update GitFolio Profile README
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
   push:
     paths:
@@ -11,6 +11,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: true
 
 jobs:
   update-readme:
